@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Pliki źródłowe">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Pliki zasobów">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Pliki źródłowe\textury">
+      <UniqueIdentifier>{519958a5-c6dd-4d65-879c-5125e9967d53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\modele">
+      <UniqueIdentifier>{e64a45c9-0dd1-465c-994b-c0ebcdd0647a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="drawScrean.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="lights.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="projekt.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="objects.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="modelLoader.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="serce.stl">
+      <Filter>Pliki źródłowe\modele</Filter>
+    </None>
+    <None Include="skull.stl">
+      <Filter>Pliki źródłowe\modele</Filter>
+    </None>
+    <None Include="lungs.stl">
+      <Filter>Pliki źródłowe\modele</Filter>
+    </None>
+    <None Include="lungs2.stl">
+      <Filter>Pliki źródłowe\modele</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="camera.h">
+      <Filter>Pliki źródłowe</Filter>
+    </ClInclude>
+    <ClInclude Include="drawScrean.h">
+      <Filter>Pliki źródłowe</Filter>
+    </ClInclude>
+    <ClInclude Include="lights.h">
+      <Filter>Pliki źródłowe</Filter>
+    </ClInclude>
+    <ClInclude Include="objects.h">
+      <Filter>Pliki źródłowe</Filter>
+    </ClInclude>
+    <ClInclude Include="modelLoader.h">
+      <Filter>Pliki źródłowe</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="wood_floor.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+    <Image Include="paint.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+    <Image Include="cealing.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+    <Image Include="poster1.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+    <Image Include="poster2.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+    <Image Include="poster3.jpg">
+      <Filter>Pliki źródłowe\textury</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
